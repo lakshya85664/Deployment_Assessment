@@ -1,0 +1,24 @@
+{
+  "rejected": [
+    {
+      "code": "STEP_LIMIT",
+      "request_id": "a49ebb3fa30f46f2ae0e4aff31957392"
+    },
+    {
+      "code": "INPUT_BUDGET",
+      "request_id": "e3fc29122e984eb8a588fa266b6c46bb"
+    },
+    {
+      "code": "INVALID_OUTPUT",
+      "request_id": "37a20cc3e89e484c9fe3decfeeeb28b5"
+    },
+    {
+      "code": "OUTPUT_BUDGET",
+      "request_id": "2aa57a9b038f4c93a7ce7d30fc29924d"
+    }
+  ],
+  "retry_calls": 2,
+  "retry_request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372",
+  "secret_pattern_matches": 0,
+  "files_scanned": 16
+}

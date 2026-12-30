@@ -1,0 +1,91 @@
+{
+  "request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372",
+  "events": [
+    {
+      "request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372",
+      "version": "1.0.0",
+      "step": "tool",
+      "outcome": "started",
+      "ts": 1798627149.4492137,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372",
+      "version": "1.0.0",
+      "step": "tool",
+      "outcome": "error",
+      "ts": 1798627149.449836,
+      "duration_ms": 0.624,
+      "attempt": 1,
+      "code": "TRANSIENT"
+    },
+    {
+      "request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372",
+      "version": "1.0.0",
+      "step": "retry",
+      "outcome": "scheduled",
+      "ts": 1798627149.4499025,
+      "duration_ms": null,
+      "attempt": 2,
+      "delay_ms": 1.0,
+      "code": "TRANSIENT"
+    },
+    {
+      "request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372",
+      "version": "1.0.0",
+      "step": "tool",
+      "outcome": "started",
+      "ts": 1798627149.4545991,
+      "duration_ms": null,
+      "attempt": 2
+    },
+    {
+      "request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372",
+      "version": "1.0.0",
+      "step": "tool",
+      "outcome": "ok",
+      "ts": 1798627149.4553845,
+      "duration_ms": 0.791,
+      "attempt": 2
+    },
+    {
+      "request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372",
+      "version": "1.0.0",
+      "step": "model",
+      "outcome": "started",
+      "ts": 1798627149.4562893,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372",
+      "version": "1.0.0",
+      "step": "model",
+      "outcome": "ok",
+      "ts": 1798627149.45868,
+      "duration_ms": 2.393,
+      "attempt": 1
+    },
+    {
+      "request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372",
+      "version": "1.0.0",
+      "step": "validation",
+      "outcome": "ok",
+      "ts": 1798627149.458851,
+      "duration_ms": null,
+      "input_tokens": 57,
+      "output_tokens": 17,
+      "token_source": "local_tokenizer"
+    },
+    {
+      "request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372",
+      "version": "1.0.0",
+      "step": "request",
+      "outcome": "ok",
+      "ts": 1798627149.458903,
+      "duration_ms": 9.809,
+      "hops": 3
+    }
+  ]
+}

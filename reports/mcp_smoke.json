@@ -1,0 +1,9 @@
+{
+  "tools": [
+    "invoke_chain",
+    "readiness"
+  ],
+  "invoke_success": true,
+  "readiness_success": true,
+  "request_id": "60420cdd2ab6415fba53847a7167eef4"
+}

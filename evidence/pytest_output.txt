@@ -1,0 +1,35 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.9, pytest-9.2.0, pluggy-1.7.0 -- E:\Tayana_Projects\Langchain_For_Agent_Engineering\Deployment_Assessment\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Deployment_Assessment
+plugins: anyio-4.17.0, langsmith-0.18.4
+collecting ... collected 26 items
+
+tests/test_deployment.py::test_invoke PASSED                             [  3%]
+tests/test_deployment.py::test_bad_schema[data0] PASSED                  [  7%]
+tests/test_deployment.py::test_bad_schema[data1] PASSED                  [ 11%]
+tests/test_deployment.py::test_bad_schema[data2] PASSED                  [ 15%]
+tests/test_deployment.py::test_bad_schema[data3] PASSED                  [ 19%]
+tests/test_deployment.py::test_bad_schema[data4] PASSED                  [ 23%]
+tests/test_deployment.py::test_sse PASSED                                [ 26%]
+tests/test_deployment.py::test_sse_failure PASSED                        [ 30%]
+tests/test_deployment.py::test_liveness_readiness PASSED                 [ 34%]
+tests/test_deployment.py::test_bad_release PASSED                        [ 38%]
+tests/test_deployment.py::test_missing_live_credentials PASSED           [ 42%]
+tests/test_deployment.py::test_rate_limit PASSED                         [ 46%]
+tests/test_deployment.py::test_rate_independent_ips_and_recovery PASSED  [ 50%]
+tests/test_deployment.py::test_rate_table_bounded PASSED                 [ 53%]
+tests/test_deployment.py::test_body_limit PASSED                         [ 57%]
+tests/test_deployment.py::test_timeout PASSED                            [ 61%]
+tests/test_deployment.py::test_guardrails[settings0-valid-STEP_LIMIT] PASSED [ 65%]
+tests/test_deployment.py::test_guardrails[settings1-valid-INPUT_BUDGET] PASSED [ 69%]
+tests/test_deployment.py::test_guardrails[settings2--INVALID_OUTPUT] PASSED [ 73%]
+tests/test_deployment.py::test_guardrails[settings3-one two three-OUTPUT_BUDGET] PASSED [ 76%]
+tests/test_deployment.py::test_retry PASSED                              [ 80%]
+tests/test_deployment.py::test_capped_retry PASSED                       [ 84%]
+tests/test_deployment.py::test_secret_suppressed PASSED                  [ 88%]
+tests/test_deployment.py::test_container_contract PASSED                 [ 92%]
+tests/test_deployment.py::test_invalid_config PASSED                     [ 96%]
+tests/test_deployment.py::test_rollout_gate PASSED                       [100%]
+
+============================= 26 passed in 2.21s ==============================

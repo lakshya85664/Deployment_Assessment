@@ -1,0 +1,6 @@
+{
+  "healthy_liveness": 200,
+  "healthy_readiness": 200,
+  "bad_liveness": 200,
+  "bad_readiness": 503
+}

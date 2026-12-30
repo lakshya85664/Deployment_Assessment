@@ -1,0 +1,41 @@
+{
+  "request_id": "e3fc29122e984eb8a588fa266b6c46bb",
+  "events": [
+    {
+      "request_id": "e3fc29122e984eb8a588fa266b6c46bb",
+      "version": "1.0.0",
+      "step": "tool",
+      "outcome": "started",
+      "ts": 1798627149.434732,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "e3fc29122e984eb8a588fa266b6c46bb",
+      "version": "1.0.0",
+      "step": "tool",
+      "outcome": "ok",
+      "ts": 1798627149.435931,
+      "duration_ms": 1.201,
+      "attempt": 1
+    },
+    {
+      "request_id": "e3fc29122e984eb8a588fa266b6c46bb",
+      "version": "1.0.0",
+      "step": "guardrail",
+      "outcome": "rejected",
+      "ts": 1798627149.4364057,
+      "duration_ms": null,
+      "code": "INPUT_BUDGET"
+    },
+    {
+      "request_id": "e3fc29122e984eb8a588fa266b6c46bb",
+      "version": "1.0.0",
+      "step": "request",
+      "outcome": "error",
+      "ts": 1798627149.4364557,
+      "duration_ms": 1.869,
+      "hops": 1
+    }
+  ]
+}

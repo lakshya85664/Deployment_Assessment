@@ -1,0 +1,6 @@
+{
+  "allowed": 200,
+  "size_cap": 413,
+  "per_ip_limit": 429,
+  "timeout": 504
+}

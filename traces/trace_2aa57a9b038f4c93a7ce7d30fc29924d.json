@@ -1,0 +1,59 @@
+{
+  "request_id": "2aa57a9b038f4c93a7ce7d30fc29924d",
+  "events": [
+    {
+      "request_id": "2aa57a9b038f4c93a7ce7d30fc29924d",
+      "version": "1.0.0",
+      "step": "tool",
+      "outcome": "started",
+      "ts": 1798627149.4429963,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "2aa57a9b038f4c93a7ce7d30fc29924d",
+      "version": "1.0.0",
+      "step": "tool",
+      "outcome": "ok",
+      "ts": 1798627149.444209,
+      "duration_ms": 1.216,
+      "attempt": 1
+    },
+    {
+      "request_id": "2aa57a9b038f4c93a7ce7d30fc29924d",
+      "version": "1.0.0",
+      "step": "model",
+      "outcome": "started",
+      "ts": 1798627149.4449315,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "2aa57a9b038f4c93a7ce7d30fc29924d",
+      "version": "1.0.0",
+      "step": "model",
+      "outcome": "ok",
+      "ts": 1798627149.4479158,
+      "duration_ms": 2.986,
+      "attempt": 1
+    },
+    {
+      "request_id": "2aa57a9b038f4c93a7ce7d30fc29924d",
+      "version": "1.0.0",
+      "step": "guardrail",
+      "outcome": "rejected",
+      "ts": 1798627149.448134,
+      "duration_ms": null,
+      "code": "OUTPUT_BUDGET"
+    },
+    {
+      "request_id": "2aa57a9b038f4c93a7ce7d30fc29924d",
+      "version": "1.0.0",
+      "step": "request",
+      "outcome": "error",
+      "ts": 1798627149.448191,
+      "duration_ms": 5.314,
+      "hops": 2
+    }
+  ]
+}

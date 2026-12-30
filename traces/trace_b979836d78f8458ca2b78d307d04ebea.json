@@ -1,0 +1,63 @@
+{
+  "request_id": "b979836d78f8458ca2b78d307d04ebea",
+  "events": [
+    {
+      "request_id": "b979836d78f8458ca2b78d307d04ebea",
+      "version": "1.0.0",
+      "step": "tool",
+      "outcome": "started",
+      "ts": 1798627836.56623,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "b979836d78f8458ca2b78d307d04ebea",
+      "version": "1.0.0",
+      "step": "tool",
+      "outcome": "ok",
+      "ts": 1798627836.5749974,
+      "duration_ms": 8.773,
+      "attempt": 1
+    },
+    {
+      "request_id": "b979836d78f8458ca2b78d307d04ebea",
+      "version": "1.0.0",
+      "step": "model",
+      "outcome": "started",
+      "ts": 1798627836.5819485,
+      "duration_ms": null,
+      "attempt": 1,
+      "stream": true
+    },
+    {
+      "request_id": "b979836d78f8458ca2b78d307d04ebea",
+      "version": "1.0.0",
+      "step": "model",
+      "outcome": "ok",
+      "ts": 1798627836.7754543,
+      "duration_ms": 193.515,
+      "attempt": 1,
+      "stream": true
+    },
+    {
+      "request_id": "b979836d78f8458ca2b78d307d04ebea",
+      "version": "1.0.0",
+      "step": "validation",
+      "outcome": "ok",
+      "ts": 1798627836.7756865,
+      "duration_ms": null,
+      "input_tokens": 80,
+      "output_tokens": 17,
+      "token_source": "local_tokenizer"
+    },
+    {
+      "request_id": "b979836d78f8458ca2b78d307d04ebea",
+      "version": "1.0.0",
+      "step": "request",
+      "outcome": "ok",
+      "ts": 1798627836.7760031,
+      "duration_ms": 210.007,
+      "hops": 2
+    }
+  ]
+}

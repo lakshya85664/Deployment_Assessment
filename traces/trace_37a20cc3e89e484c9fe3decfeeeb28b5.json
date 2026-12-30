@@ -1,0 +1,59 @@
+{
+  "request_id": "37a20cc3e89e484c9fe3decfeeeb28b5",
+  "events": [
+    {
+      "request_id": "37a20cc3e89e484c9fe3decfeeeb28b5",
+      "version": "1.0.0",
+      "step": "tool",
+      "outcome": "started",
+      "ts": 1798627149.4373174,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "37a20cc3e89e484c9fe3decfeeeb28b5",
+      "version": "1.0.0",
+      "step": "tool",
+      "outcome": "ok",
+      "ts": 1798627149.4382918,
+      "duration_ms": 0.976,
+      "attempt": 1
+    },
+    {
+      "request_id": "37a20cc3e89e484c9fe3decfeeeb28b5",
+      "version": "1.0.0",
+      "step": "model",
+      "outcome": "started",
+      "ts": 1798627149.438856,
+      "duration_ms": null,
+      "attempt": 1
+    },
+    {
+      "request_id": "37a20cc3e89e484c9fe3decfeeeb28b5",
+      "version": "1.0.0",
+      "step": "model",
+      "outcome": "ok",
+      "ts": 1798627149.441739,
+      "duration_ms": 2.885,
+      "attempt": 1
+    },
+    {
+      "request_id": "37a20cc3e89e484c9fe3decfeeeb28b5",
+      "version": "1.0.0",
+      "step": "guardrail",
+      "outcome": "rejected",
+      "ts": 1798627149.4418921,
+      "duration_ms": null,
+      "code": "INVALID_OUTPUT"
+    },
+    {
+      "request_id": "37a20cc3e89e484c9fe3decfeeeb28b5",
+      "version": "1.0.0",
+      "step": "request",
+      "outcome": "error",
+      "ts": 1798627149.4419458,
+      "duration_ms": 4.73,
+      "hops": 2
+    }
+  ]
+}

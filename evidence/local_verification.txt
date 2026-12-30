@@ -1,0 +1,117 @@
+{"event": "startup", "version": "1.0.0"}
+{"request_id": "946042eea1114ff29ccef968adc02cf2", "version": "1.0.0", "step": "tool", "outcome": "started", "ts": 1798627149.1143055, "duration_ms": null, "attempt": 1}
+{"request_id": "946042eea1114ff29ccef968adc02cf2", "version": "1.0.0", "step": "tool", "outcome": "ok", "ts": 1798627149.1220748, "duration_ms": 7.782, "attempt": 1}
+{"request_id": "946042eea1114ff29ccef968adc02cf2", "version": "1.0.0", "step": "model", "outcome": "started", "ts": 1798627149.123723, "duration_ms": null, "attempt": 1}
+{"request_id": "946042eea1114ff29ccef968adc02cf2", "version": "1.0.0", "step": "model", "outcome": "ok", "ts": 1798627149.129058, "duration_ms": 5.341, "attempt": 1}
+{"request_id": "946042eea1114ff29ccef968adc02cf2", "version": "1.0.0", "step": "validation", "outcome": "ok", "ts": 1798627149.129968, "duration_ms": null, "input_tokens": 70, "output_tokens": 17, "token_source": "local_tokenizer"}
+{"request_id": "946042eea1114ff29ccef968adc02cf2", "version": "1.0.0", "step": "request", "outcome": "ok", "ts": 1798627149.1300516, "duration_ms": 715.564, "hops": 2}
+{"request_id": "7ddc9d2ac5974d72a243644ff0ea6817", "version": "1.0.0", "step": "tool", "outcome": "started", "ts": 1798627149.1363862, "duration_ms": null, "attempt": 1}
+{"request_id": "7ddc9d2ac5974d72a243644ff0ea6817", "version": "1.0.0", "step": "tool", "outcome": "ok", "ts": 1798627149.1376631, "duration_ms": 1.28, "attempt": 1}
+{"request_id": "7ddc9d2ac5974d72a243644ff0ea6817", "version": "1.0.0", "step": "model", "outcome": "started", "ts": 1798627149.1383529, "duration_ms": null, "attempt": 1, "stream": true}
+{"request_id": "7ddc9d2ac5974d72a243644ff0ea6817", "version": "1.0.0", "step": "model", "outcome": "ok", "ts": 1798627149.3332403, "duration_ms": 194.89, "attempt": 1, "stream": true}
+{"request_id": "7ddc9d2ac5974d72a243644ff0ea6817", "version": "1.0.0", "step": "validation", "outcome": "ok", "ts": 1798627149.3333604, "duration_ms": null, "input_tokens": 70, "output_tokens": 17, "token_source": "local_tokenizer"}
+{"request_id": "7ddc9d2ac5974d72a243644ff0ea6817", "version": "1.0.0", "step": "request", "outcome": "ok", "ts": 1798627149.333488, "duration_ms": 197.22, "hops": 2}
+{"request_id": "b68b99bbbab8426f9204a95c37bf84ba", "version": "1.0.0", "step": "readiness", "outcome": "started", "ts": 1798627149.346571, "duration_ms": null}
+{"request_id": "b68b99bbbab8426f9204a95c37bf84ba", "version": "1.0.0", "step": "readiness", "outcome": "ok", "ts": 1798627149.3496175, "duration_ms": 3.05}
+{
+  "invoke": 200,
+  "stream": 200,
+  "sse_delta_events": 12,
+  "invalid": 422,
+  "invoke_latency_ms": 727.947,
+  "request_id": "946042eea1114ff29ccef968adc02cf2"
+}
+{"event": "shutdown", "version": "1.0.0"}
+{"event": "startup", "version": "1.0.0"}
+{"event": "shutdown", "version": "1.0.0"}
+{
+  "healthy_liveness": 200,
+  "healthy_readiness": 200,
+  "bad_liveness": 200,
+  "bad_readiness": 503
+}
+{"event": "startup", "version": "1.0.0"}
+{"request_id": "fe591f744096498bb752e138d0bbdf9a", "version": "1.0.0", "step": "tool", "outcome": "started", "ts": 1798627149.3772805, "duration_ms": null, "attempt": 1}
+{"request_id": "fe591f744096498bb752e138d0bbdf9a", "version": "1.0.0", "step": "tool", "outcome": "ok", "ts": 1798627149.379022, "duration_ms": 1.745, "attempt": 1}
+{"request_id": "fe591f744096498bb752e138d0bbdf9a", "version": "1.0.0", "step": "model", "outcome": "started", "ts": 1798627149.3801267, "duration_ms": null, "attempt": 1}
+{"request_id": "fe591f744096498bb752e138d0bbdf9a", "version": "1.0.0", "step": "model", "outcome": "ok", "ts": 1798627149.38264, "duration_ms": 2.515, "attempt": 1}
+{"request_id": "fe591f744096498bb752e138d0bbdf9a", "version": "1.0.0", "step": "validation", "outcome": "ok", "ts": 1798627149.38278, "duration_ms": null, "input_tokens": 69, "output_tokens": 17, "token_source": "local_tokenizer"}
+{"request_id": "fe591f744096498bb752e138d0bbdf9a", "version": "1.0.0", "step": "request", "outcome": "ok", "ts": 1798627149.3828356, "duration_ms": 5.81, "hops": 2}
+{"event": "shutdown", "version": "1.0.0"}
+{"event": "startup", "version": "1.0.0"}
+{"request_id": "9ee4956a727d4e3fb670419849c47729", "version": "1.0.0", "step": "tool", "outcome": "started", "ts": 1798627149.4012604, "duration_ms": null, "attempt": 1}
+{"request_id": "9ee4956a727d4e3fb670419849c47729", "version": "1.0.0", "step": "tool", "outcome": "error", "ts": 1798627149.4241111, "duration_ms": 22.854, "attempt": 1, "code": "TIMEOUT"}
+{"request_id": "9ee4956a727d4e3fb670419849c47729", "version": "1.0.0", "step": "guardrail", "outcome": "rejected", "ts": 1798627149.424263, "duration_ms": null, "code": "TIMEOUT"}
+{"request_id": "9ee4956a727d4e3fb670419849c47729", "version": "1.0.0", "step": "request", "outcome": "error", "ts": 1798627149.4243264, "duration_ms": 23.261, "hops": 1}
+{"event": "shutdown", "version": "1.0.0"}
+{"request_id": "a49ebb3fa30f46f2ae0e4aff31957392", "version": "1.0.0", "step": "tool", "outcome": "started", "ts": 1798627149.4311552, "duration_ms": null, "attempt": 1}
+{"request_id": "a49ebb3fa30f46f2ae0e4aff31957392", "version": "1.0.0", "step": "tool", "outcome": "ok", "ts": 1798627149.4329247, "duration_ms": 1.773, "attempt": 1}
+{"request_id": "a49ebb3fa30f46f2ae0e4aff31957392", "version": "1.0.0", "step": "guardrail", "outcome": "rejected", "ts": 1798627149.4336514, "duration_ms": null, "code": "STEP_LIMIT"}
+{"request_id": "a49ebb3fa30f46f2ae0e4aff31957392", "version": "1.0.0", "step": "guardrail", "outcome": "rejected", "ts": 1798627149.433728, "duration_ms": null, "code": "STEP_LIMIT"}
+{"request_id": "a49ebb3fa30f46f2ae0e4aff31957392", "version": "1.0.0", "step": "request", "outcome": "error", "ts": 1798627149.4337668, "duration_ms": 2.868, "hops": 1}
+{"request_id": "e3fc29122e984eb8a588fa266b6c46bb", "version": "1.0.0", "step": "tool", "outcome": "started", "ts": 1798627149.434732, "duration_ms": null, "attempt": 1}
+{"request_id": "e3fc29122e984eb8a588fa266b6c46bb", "version": "1.0.0", "step": "tool", "outcome": "ok", "ts": 1798627149.435931, "duration_ms": 1.201, "attempt": 1}
+{"request_id": "e3fc29122e984eb8a588fa266b6c46bb", "version": "1.0.0", "step": "guardrail", "outcome": "rejected", "ts": 1798627149.4364057, "duration_ms": null, "code": "INPUT_BUDGET"}
+{"request_id": "e3fc29122e984eb8a588fa266b6c46bb", "version": "1.0.0", "step": "request", "outcome": "error", "ts": 1798627149.4364557, "duration_ms": 1.869, "hops": 1}
+{"request_id": "37a20cc3e89e484c9fe3decfeeeb28b5", "version": "1.0.0", "step": "tool", "outcome": "started", "ts": 1798627149.4373174, "duration_ms": null, "attempt": 1}
+{"request_id": "37a20cc3e89e484c9fe3decfeeeb28b5", "version": "1.0.0", "step": "tool", "outcome": "ok", "ts": 1798627149.4382918, "duration_ms": 0.976, "attempt": 1}
+{"request_id": "37a20cc3e89e484c9fe3decfeeeb28b5", "version": "1.0.0", "step": "model", "outcome": "started", "ts": 1798627149.438856, "duration_ms": null, "attempt": 1}
+{"request_id": "37a20cc3e89e484c9fe3decfeeeb28b5", "version": "1.0.0", "step": "model", "outcome": "ok", "ts": 1798627149.441739, "duration_ms": 2.885, "attempt": 1}
+{"request_id": "37a20cc3e89e484c9fe3decfeeeb28b5", "version": "1.0.0", "step": "guardrail", "outcome": "rejected", "ts": 1798627149.4418921, "duration_ms": null, "code": "INVALID_OUTPUT"}
+{"request_id": "37a20cc3e89e484c9fe3decfeeeb28b5", "version": "1.0.0", "step": "request", "outcome": "error", "ts": 1798627149.4419458, "duration_ms": 4.73, "hops": 2}
+{"request_id": "2aa57a9b038f4c93a7ce7d30fc29924d", "version": "1.0.0", "step": "tool", "outcome": "started", "ts": 1798627149.4429963, "duration_ms": null, "attempt": 1}
+{"request_id": "2aa57a9b038f4c93a7ce7d30fc29924d", "version": "1.0.0", "step": "tool", "outcome": "ok", "ts": 1798627149.444209, "duration_ms": 1.216, "attempt": 1}
+{"request_id": "2aa57a9b038f4c93a7ce7d30fc29924d", "version": "1.0.0", "step": "model", "outcome": "started", "ts": 1798627149.4449315, "duration_ms": null, "attempt": 1}
+{"request_id": "2aa57a9b038f4c93a7ce7d30fc29924d", "version": "1.0.0", "step": "model", "outcome": "ok", "ts": 1798627149.4479158, "duration_ms": 2.986, "attempt": 1}
+{"request_id": "2aa57a9b038f4c93a7ce7d30fc29924d", "version": "1.0.0", "step": "guardrail", "outcome": "rejected", "ts": 1798627149.448134, "duration_ms": null, "code": "OUTPUT_BUDGET"}
+{"request_id": "2aa57a9b038f4c93a7ce7d30fc29924d", "version": "1.0.0", "step": "request", "outcome": "error", "ts": 1798627149.448191, "duration_ms": 5.314, "hops": 2}
+{"request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372", "version": "1.0.0", "step": "tool", "outcome": "started", "ts": 1798627149.4492137, "duration_ms": null, "attempt": 1}
+{"request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372", "version": "1.0.0", "step": "tool", "outcome": "error", "ts": 1798627149.449836, "duration_ms": 0.624, "attempt": 1, "code": "TRANSIENT"}
+{"request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372", "version": "1.0.0", "step": "retry", "outcome": "scheduled", "ts": 1798627149.4499025, "duration_ms": null, "attempt": 2, "delay_ms": 1.0, "code": "TRANSIENT"}
+{"request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372", "version": "1.0.0", "step": "tool", "outcome": "started", "ts": 1798627149.4545991, "duration_ms": null, "attempt": 2}
+{"request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372", "version": "1.0.0", "step": "tool", "outcome": "ok", "ts": 1798627149.4553845, "duration_ms": 0.791, "attempt": 2}
+{"request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372", "version": "1.0.0", "step": "model", "outcome": "started", "ts": 1798627149.4562893, "duration_ms": null, "attempt": 1}
+{"request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372", "version": "1.0.0", "step": "model", "outcome": "ok", "ts": 1798627149.45868, "duration_ms": 2.393, "attempt": 1}
+{"request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372", "version": "1.0.0", "step": "validation", "outcome": "ok", "ts": 1798627149.458851, "duration_ms": null, "input_tokens": 57, "output_tokens": 17, "token_source": "local_tokenizer"}
+{"request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372", "version": "1.0.0", "step": "request", "outcome": "ok", "ts": 1798627149.458903, "duration_ms": 9.809, "hops": 3}
+{"request_id": "b76bb5f53ed84bf8a5cd267dac0caf62", "version": "1.0.0", "step": "tool", "outcome": "started", "ts": 1798627149.6655452, "duration_ms": null, "attempt": 1}
+{"request_id": "b76bb5f53ed84bf8a5cd267dac0caf62", "version": "1.0.0", "step": "tool", "outcome": "ok", "ts": 1798627149.6675847, "duration_ms": 2.043, "attempt": 1}
+{"request_id": "b76bb5f53ed84bf8a5cd267dac0caf62", "version": "1.0.0", "step": "model", "outcome": "started", "ts": 1798627152.4230115, "duration_ms": null, "attempt": 1}
+{"request_id": "b76bb5f53ed84bf8a5cd267dac0caf62", "version": "1.0.0", "step": "model", "outcome": "ok", "ts": 1798627155.7713642, "duration_ms": 3348.358, "attempt": 1}
+{"request_id": "b76bb5f53ed84bf8a5cd267dac0caf62", "version": "1.0.0", "step": "validation", "outcome": "ok", "ts": 1798627155.7716208, "duration_ms": null, "input_tokens": 74, "output_tokens": 73, "token_source": "local_tokenizer"}
+{"request_id": "b76bb5f53ed84bf8a5cd267dac0caf62", "version": "1.0.0", "step": "request", "outcome": "ok", "ts": 1798627155.7716625, "duration_ms": 6106.311, "hops": 2}
+{
+  "allowed": 200,
+  "size_cap": 413,
+  "per_ip_limit": 429,
+  "timeout": 504
+}
+{
+  "rejected": [
+    {
+      "code": "STEP_LIMIT",
+      "request_id": "a49ebb3fa30f46f2ae0e4aff31957392"
+    },
+    {
+      "code": "INPUT_BUDGET",
+      "request_id": "e3fc29122e984eb8a588fa266b6c46bb"
+    },
+    {
+      "code": "INVALID_OUTPUT",
+      "request_id": "37a20cc3e89e484c9fe3decfeeeb28b5"
+    },
+    {
+      "code": "OUTPUT_BUDGET",
+      "request_id": "2aa57a9b038f4c93a7ce7d30fc29924d"
+    }
+  ],
+  "retry_calls": 2,
+  "retry_request_id": "c5ffb01c6eb24ac0b7dcbd1a59c18372",
+  "secret_pattern_matches": 0,
+  "files_scanned": 16
+}
+{
+  "success": true,
+  "request_id": "b76bb5f53ed84bf8a5cd267dac0caf62",
+  "version": "1.0.0"
+}

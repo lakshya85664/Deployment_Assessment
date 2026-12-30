@@ -1,0 +1,8 @@
+{
+  "invoke": 200,
+  "stream": 200,
+  "sse_delta_events": 12,
+  "invalid": 422,
+  "invoke_latency_ms": 727.947,
+  "request_id": "946042eea1114ff29ccef968adc02cf2"
+}

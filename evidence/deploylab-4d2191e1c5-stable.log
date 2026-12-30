@@ -1,0 +1,18 @@
+{"event": "startup", "version": "1.0.0"}
+{"event": "shutdown", "version": "1.0.0"}
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+{"request_id": "48df55d6d4a54446a8425586f33e1bc1", "version": "1.0.0", "step": "readiness", "outcome": "started", "ts": 1798627578.17605, "duration_ms": null}
+{"request_id": "48df55d6d4a54446a8425586f33e1bc1", "version": "1.0.0", "step": "readiness", "outcome": "ok", "ts": 1798627578.7328486, "duration_ms": 556.802}
+{"request_id": "8de80ebefe224a0fa6da4401820c2a59", "version": "1.0.0", "step": "tool", "outcome": "started", "ts": 1798627578.7387888, "duration_ms": null, "attempt": 1}
+{"request_id": "8de80ebefe224a0fa6da4401820c2a59", "version": "1.0.0", "step": "tool", "outcome": "ok", "ts": 1798627578.7401056, "duration_ms": 1.323, "attempt": 1}
+{"request_id": "8de80ebefe224a0fa6da4401820c2a59", "version": "1.0.0", "step": "model", "outcome": "started", "ts": 1798627578.7413354, "duration_ms": null, "attempt": 1}
+{"request_id": "8de80ebefe224a0fa6da4401820c2a59", "version": "1.0.0", "step": "model", "outcome": "ok", "ts": 1798627578.7435646, "duration_ms": 2.231, "attempt": 1}
+{"request_id": "8de80ebefe224a0fa6da4401820c2a59", "version": "1.0.0", "step": "validation", "outcome": "ok", "ts": 1798627578.7437057, "duration_ms": null, "input_tokens": 70, "output_tokens": 17, "token_source": "local_tokenizer"}
+{"request_id": "8de80ebefe224a0fa6da4401820c2a59", "version": "1.0.0", "step": "request", "outcome": "ok", "ts": 1798627578.7437832, "duration_ms": 5.122, "hops": 2}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1]

@@ -1,0 +1,9 @@
+{
+  "base_image": "python@sha256:326df678c20c78d465db501563f3492d17c42a4afe33a1f2bf5406a1d56b0e86",
+  "stable_image_id": "sha256:cac9385e82b3941b956d64ec698de6e7ced9f1b19c9e9ca8c6f3d1415ff4effe",
+  "candidate_image_id": "sha256:c5e6747e4051df398ab1163c46d4a2ad2f747e796f7b3594f1467cb6e7511a67",
+  "uid": 10001,
+  "non_root": true,
+  "stable_http_success": true,
+  "resolved_dependencies": "evidence/container_dependency_lock.txt"
+}

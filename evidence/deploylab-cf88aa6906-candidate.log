@@ -1,0 +1,12 @@
+{"event": "startup", "version": "1.1.0-bad"}
+{"event": "shutdown", "version": "1.1.0-bad"}
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+{"request_id": "c4ce65f05c8e4596ae677bd7f64582ae", "version": "1.1.0-bad", "step": "guardrail", "outcome": "rejected", "ts": 1798627372.6752894, "duration_ms": null, "code": "NOT_READY"}
+{"request_id": "c4ce65f05c8e4596ae677bd7f64582ae", "version": "1.1.0-bad", "step": "request", "outcome": "error", "ts": 1798627372.6753695, "duration_ms": 10.636, "hops": 0}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1]
